@@ -1,0 +1,190 @@
+
+:root {
+    --color-principal: #00b809;
+    --color-secundario: #01b607;
+    --color-texto: #333;
+    --color-blanco: #fff;
+    --tamano-max: 1200px;
+}
+
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+    padding: 0;
+    color: var(--color-texto);
+    background-color: #f5f5f5;
+}
+
+
+header {
+    background-color: var(--color-principal);
+    color: var(--color-blanco);
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 10;
+}
+
+.nav {
+    max-width: var(--tamano-max);
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1em;
+}
+
+.menu {
+    list-style: none;
+    display: flex;
+    gap: 1.5em;
+    margin: 0;
+}
+
+.menu a {
+    text-decoration: none;
+    color: var(--color-blanco);
+    font-weight: bold;
+}
+
+.menu a:hover {
+    color: var(--color-secundario);
+}
+
+
+.principal {
+    background-image: url('https://www.amb.gov.co/wp-content/uploads/foto-transporte-amb.jpeg');
+    background-size: cover;
+    background-position: center;
+    height: 90vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    color: var(--color-blanco);
+    text-align: center;
+    margin-top: 70px; 
+}
+
+.principal::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.4);
+}
+
+.principal-text {
+    position: relative;
+    z-index: 1;
+}
+
+.principal button {
+    background-color: var(--color-secundario);
+    border: none;
+    padding: 0.8em 1.5em;
+    border-radius: 5px;
+    font-size: 1em;
+    cursor: pointer;
+}
+
+.principal button:hover {
+    background-color: var(--color-principal);
+    color: var(--color-blanco);
+}
+
+
+.servicios {
+    max-width: var(--tamano-max);
+    margin: auto;
+    padding: 4em 1em;
+    text-align: center;
+}
+
+.cards {
+    display: flex;
+    gap: 1.5em;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.card {
+    background-color: var(--color-blanco);
+    padding: 1.5em;
+    border-radius: 10px;
+    width: 300px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    position: relative;
+}
+
+.card::after {
+    content: "❔";
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    font-size: 1.5em;
+}
+
+
+.card2 {
+    background-color: var(--color-blanco);
+    padding: 1.5em;
+    border-radius: 10px;
+    width: 300px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    position: relative;
+}
+
+.card2::after {
+    content: "🚍";
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    font-size: 1.5em;
+}
+
+.card3 {
+    background-color: var(--color-blanco);
+    padding: 1.5em;
+    border-radius: 10px;
+    width: 300px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    position: relative;
+}
+
+.card3::after {
+    content: "📲";
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    font-size: 1.5em;
+}
+
+
+
+.contacto {
+    background-color: var(--color-secundario);
+    padding: 3em 1em;
+    text-align: center;
+}
+
+form {
+    max-width: 500px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+    text-align: left;
+}
+
+
+input:focus, select:focus {
+    outline: 2px solid var(--color-principal);
+    background-color: #e8f5e9;
+}
+
+button[type="submit"]:hover {
+    background-color: var(--color-principal);
+    color: var(--color-blanco);
+}
+
